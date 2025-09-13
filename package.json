@@ -1,0 +1,35 @@
+{
+  "name": "create-niuma-admin",
+  "version": "1.0.0",
+  "description": "Niuma Admin 项目的脚手架",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "bin": {
+    "create-app": "./dist/index.js",
+    "create-niuma-admin": "./dist/index.js"
+  },
+  "files": [
+    "dist/",
+    "template/"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "minimist": "^1.2.8",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/minimist": "^1.2.5",
+    "@types/node": "^24.3.3",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
